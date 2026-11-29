@@ -1,119 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#5a1725">
 <title>For Mowgli, with love ♡</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=IM+Fell+English:ital@0;1&display=swap');
 :root{--wine:#5a1725;--wine2:#7b2636;--cream:#f6eedc;--paper:#fff9ec;--gold:#b18a4a;--ink:#3d2523;--muted:#806c5e}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Cormorant Garamond',serif;font-size:19px}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.23'/%3E%3C/svg%3E");z-index:10}
-button{font:inherit;cursor:pointer}.hero{min-height:100svh;display:grid;place-items:center;padding:34px 18px;background:radial-gradient(ellipse at 50% 35%,#8a3945 0,#5a1725 56%,#35101a 100%);color:var(--cream);text-align:center;overflow:hidden;position:relative}
-.hero:after{content:"✦  ·  ✧  ·  ✦";position:absolute;bottom:28px;letter-spacing:14px;color:#d8bb83;opacity:.7}
-.kicker{letter-spacing:4px;text-transform:uppercase;font-size:13px;color:#e5cf9f}.hero h1{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(56px,11vw,100px);margin:8px 0 0;color:#f8e9c8}.hero p{font-style:italic;color:#ead9bc;margin:4px 0 28px}
-.envelope-wrap{width:min(340px,82vw);height:225px;position:relative;margin:8px auto 22px;perspective:1000px;cursor:pointer;filter:drop-shadow(0 18px 20px #210b10aa)}
-.envelope{position:absolute;inset:0;background:#e9d7b7;border-radius:5px;overflow:visible}
-.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#f5e8cc,#d9c29b);clip-path:polygon(0 0,100% 0,50% 57%);z-index:3}
-.envelope:after{content:"";position:absolute;inset:0;background:linear-gradient(35deg,#d2b88f,#f1dfbd);clip-path:polygon(0 100%,0 0,50% 57%,100% 0,100% 100%);z-index:2}
-.flap{position:absolute;inset:0;background:#c9aa7d;clip-path:polygon(0 0,100% 0,50% 60%);transform-origin:top;transition:transform .9s ease;z-index:4;backface-visibility:hidden}
-.seal{position:absolute;z-index:5;left:50%;top:52%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#a84954,#6a1425 70%);border:2px solid #c99c60;color:#f4d9a7;font-size:26px;box-shadow:0 3px 8px #54202a66;transition:opacity .3s}
-.letter-peek{position:absolute;z-index:1;left:7%;right:7%;bottom:8px;height:88%;background:var(--paper);padding:20px 10px;color:var(--wine);font-family:'IM Fell English',serif;font-style:italic}
-.envelope-wrap.open .flap{transform:rotateX(180deg);z-index:1}.envelope-wrap.open .seal{opacity:0}.envelope-wrap.open{transform:translateY(-4px)}
-.open-hint{font-size:14px;letter-spacing:2px;color:#ead9bc;text-transform:uppercase}
-main{max-width:920px;margin:auto;padding:0 20px 70px}.section{padding:76px 0 20px}.section-head{text-align:center;margin-bottom:28px}.eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(42px,8vw,62px);color:var(--wine);margin:3px 0}.ornament{color:var(--gold);letter-spacing:8px}
-.paper{background:var(--paper);border:1px solid #d9c7a6;box-shadow:0 12px 32px #59332212;padding:clamp(22px,5vw,48px);position:relative}
-.paper:before{content:"";position:absolute;inset:9px;border:1px solid #eadfc9;pointer-events:none}
-.letter-text{font-family:'IM Fell English',serif;font-size:19px;line-height:1.8;position:relative}.letter-text p{margin:0 0 17px}.signature{font-family:'Great Vibes',cursive;font-size:38px;color:var(--wine);text-align:right}
-.btn{border:1px solid var(--gold);background:var(--wine);color:#fff4df;padding:12px 23px;border-radius:2px;letter-spacing:1px;transition:.2s}.btn:hover{background:var(--wine2);transform:translateY(-2px)}.btn.light{background:transparent;color:var(--wine)}.center{text-align:center}
-.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.photo{background:#e8dcc4;padding:9px 9px 35px;box-shadow:0 7px 18px #41201616;transform:rotate(var(--r));}.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#d9c7a6}.photo span{display:block;text-align:center;padding-top:9px;font-family:'IM Fell English',serif;font-style:italic;color:#6b5141;font-size:16px}
-.memory-note{text-align:center;font-style:italic;color:var(--muted);margin-top:18px;font-size:16px}
-.secret{max-width:650px;margin:auto;text-align:center}.secret-content{display:none;margin-top:20px;font-family:'IM Fell English',serif;font-style:italic;line-height:1.8}.secret-content.show{display:block;animation:fade .7s}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.surprise{background:var(--wine);color:var(--cream);padding:38px 24px;text-align:center;position:relative}.surprise h2{color:#f7e7c5}.surprise p{color:#ead9bc}.surprise-message{display:none;font-family:'Great Vibes',cursive;font-size:42px;color:#f7dba5;margin-top:20px}.surprise-message.show{display:block;animation:fade .8s}
-.music-box{max-width:650px;margin:auto}.track-list{list-style:none;padding:0;margin:18px 0}.track-list li{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #e6d8c0;font-size:17px}.track-list button{border:0;background:transparent;color:var(--wine);font-size:20px}.track-name{flex:1}.small{font-size:14px;color:var(--muted)}input[type=file]{max-width:100%;font:14px Arial;color:var(--muted);margin:12px 0}
-footer{text-align:center;padding:55px 20px 35px;color:var(--muted);font-style:italic}footer strong{font-family:'Great Vibes',cursive;color:var(--wine);font-size:32px;font-weight:400}
-@media(min-width:650px){.gallery{grid-template-columns:repeat(3,1fr)}.photo:nth-child(3n+2){margin-top:24px}.photo:nth-child(3n){margin-top:8px}}
-@media(max-width:420px){.gallery{gap:9px}.photo{padding:6px 6px 28px}.photo span{font-size:14px}.section{padding-top:58px}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Cormorant Garamond',serif;font-size:19px}button{font:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.hero{min-height:100svh;display:grid;place-items:center;padding:34px 18px;background:radial-gradient(ellipse at 50% 35%,#8a3945 0,#5a1725 56%,#35101a 100%);color:var(--cream);text-align:center;overflow:hidden;position:relative}.kicker,.eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:12px;color:#d9bd89}.hero h1{font-family:'Great Vibes',cursive;font-size:clamp(58px,12vw,100px);font-weight:400;margin:8px 0;color:#f8e9c8}.hero p{font-style:italic;color:#ead9bc;margin:4px 0 25px}.envelope-wrap{width:min(340px,82vw);height:225px;position:relative;margin:10px auto 20px;padding:0;border:0;background:transparent;display:block;filter:drop-shadow(0 18px 20px #210b10aa);-webkit-appearance:none;appearance:none}.envelope{position:absolute;inset:0;background:#e9d7b7;border-radius:5px;overflow:hidden}.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#f5e8cc,#d9c29b);clip-path:polygon(0 0,100% 0,50% 57%);z-index:3}.envelope:after{content:"";position:absolute;inset:0;background:linear-gradient(35deg,#d2b88f,#f1dfbd);clip-path:polygon(0 100%,0 0,50% 57%,100% 0,100% 100%);z-index:2}.flap{position:absolute;inset:0;background:#c9aa7d;clip-path:polygon(0 0,100% 0,50% 60%);transform-origin:top;transition:transform .8s ease;z-index:4;backface-visibility:hidden}.seal{position:absolute;z-index:5;left:50%;top:52%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#a84954,#6a1425 70%);border:2px solid #c99c60;color:#f4d9a7;font-size:28px}.envelope-wrap.open .flap{transform:rotateX(180deg);z-index:1}.envelope-wrap.open .seal{opacity:0}.open-hint{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#ead9bc}.btn{border:1px solid var(--gold);background:var(--wine);color:#fff4df;padding:12px 23px;border-radius:3px;letter-spacing:1px;min-height:46px}.btn.light{background:transparent;color:var(--wine)}.btn:active{transform:scale(.98)}
+main{max-width:920px;margin:auto;padding:0 20px 70px}.section{padding:65px 0 15px}.section-head{text-align:center;margin-bottom:25px}.section-head h2,.surprise h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(43px,8vw,62px);color:var(--wine);margin:4px 0}.ornament{color:var(--gold);letter-spacing:8px}.paper{background:var(--paper);border:1px solid #d9c7a6;box-shadow:0 12px 32px #59332212;padding:clamp(22px,5vw,44px);position:relative}.paper:before{content:"";position:absolute;inset:9px;border:1px solid #eadfc9;pointer-events:none}.letter-text{font-family:'IM Fell English',serif;font-size:18px;line-height:1.85;position:relative;overflow-wrap:anywhere}.letter-text p{white-space:pre-wrap;margin:0 0 17px}.signature{font-family:'Great Vibes',cursive;font-size:36px;color:var(--wine);text-align:right}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.photo{background:#e8dcc4;padding:9px 9px 30px;box-shadow:0 7px 18px #41201616;transform:rotate(var(--r))}.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#d9c7a6}.photo span{display:block;text-align:center;padding-top:9px;font-family:'IM Fell English',serif;font-style:italic;color:#6b5141;font-size:15px}.memory-note,.small{color:var(--muted);font-size:14px;text-align:center}.secret{max-width:680px;margin:auto;text-align:center}.secret-content,.surprise-message{display:none;margin-top:22px;line-height:1.8;white-space:pre-wrap;position:relative}.secret-content.show,.surprise-message.show{display:block;animation:fade .5s}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.secret-content{font-family:'IM Fell English',serif;font-style:italic}.surprise{background:var(--wine);color:var(--cream);padding:36px 22px;text-align:center}.surprise h2{color:#f7e7c5}.surprise p{color:#ead9bc}.surprise-message{font-family:'Great Vibes',cursive;font-size:40px;color:#f7dba5}.music-box{max-width:650px;margin:auto}.track-list{list-style:none;padding:0}.track-list li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #e6d8c0}.track-list button{border:0;background:transparent;color:var(--wine);font-size:20px;padding:8px}input[type=file]{max-width:100%;font:14px Arial;color:var(--muted);margin:12px 0}footer{text-align:center;padding:45px 20px;color:var(--muted);font-style:italic}footer strong{font-family:'Great Vibes',cursive;color:var(--wine);font-size:32px;font-weight:400}
+@media(min-width:650px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:420px){.gallery{gap:9px}.photo{padding:6px 6px 25px}.section{padding-top:52px}}
 </style>
 </head>
 <body>
-<header class="hero">
-  <div>
-    <div class="kicker">A little something, made with love</div>
-    <h1>For my Mowgli</h1>
-    <p>Some feelings deserve their own little place.</p>
-    <div class="envelope-wrap" id="envelope" role="button" tabindex="0" aria-label="Open the love letter">
-      <div class="envelope"><div class="letter-peek">To my favourite person<br><br>Open when you're ready…</div><div class="flap"></div><div class="seal">♡</div></div>
-    </div>
-    <div class="open-hint">Tap the seal to open</div>
-  </div>
-</header>
+<header class="hero" id="top"><div>
+<div class="kicker">A little something, made with love</div><h1>For my Mowgli</h1><p>Some feelings deserve their own little place.</p>
+<button class="envelope-wrap" id="envelope" type="button" aria-label="Open the letter"><span class="envelope"><span class="flap"></span><span class="seal">♡</span></span></button>
+<div class="open-hint">Tap the envelope to open</div>
+<button class="btn" id="openLetter" type="button" style="margin-top:18px">Read my letter ♡</button>
+</div></header>
 <main>
-<section class="section" id="letter">
-  <div class="section-head"><div class="eyebrow">A note from my heart</div><h2>My dearest Mowgli</h2><div class="ornament">— ✧ —</div></div>
-  <div class="paper letter-text">
-    <p>My Mowgli,</p>
-    <p>I wanted to make you something that you could open whenever you miss me, whenever you need a little reminder, or simply whenever you want to smile.</p>
-    <p>Thank you for being part of my days, for the little moments that become big memories, and for all the laughter tucked between ordinary things. I hope this tiny corner of the internet feels like a warm letter saved just for you.</p>
-    <p>There is so much more I could say, but for now, just remember this: you are loved, appreciated, and very special to me.</p>
-    <p class="signature">Yours, always ♡</p>
-  </div>
-</section>
-<section class="section" id="memories">
-  <div class="section-head"><div class="eyebrow">Little moments, forever keepsakes</div><h2>Our memories</h2><div class="ornament">— ✧ —</div></div>
-  <div class="gallery">
-    <div class="photo" style="--r:-2deg"><img src="assets/photo-1.jpg" alt="Our memory one"><span>Our favourite little moment</span></div>
-    <div class="photo" style="--r:2deg"><img src="assets/photo-2.jpg" alt="Our memory two"><span>A day I'll keep close</span></div>
-    <div class="photo" style="--r:-1deg"><img src="assets/photo-3.jpg" alt="Our memory three"><span>Just us being us</span></div>
-  </div>
-  <p class="memory-note">Replace these photo spaces with your own favourite pictures.</p>
-</section>
-<section class="section">
-  <div class="section-head"><div class="eyebrow">Only you can read this</div><h2>A little secret</h2><div class="ornament">— ✧ —</div></div>
-  <div class="paper secret">
-    <p>There's a message folded away just for you.</p>
-    <button class="btn light" id="secretBtn">Unfold my secret ♡</button>
-    <div class="secret-content" id="secretText">If I could keep one thing from all our days, it would be the feeling of being happy in the smallest moments with you. This is your reminder that you matter to me more than these little words can explain. ♡</div>
-  </div>
-</section>
-<section class="section">
-  <div class="surprise">
-    <div class="eyebrow" style="color:#d7b77d">A tiny surprise</div><h2>Just for you</h2>
-    <p>Because you deserve a surprise for no particular reason.</p>
-    <button class="btn" id="surpriseBtn" style="background:#f4e5c7;color:#5a1725">Open your surprise ✨</button>
-    <div class="surprise-message" id="surpriseText">You are my favourite plot twist. ♡</div>
-  </div>
-</section>
-<section class="section" id="music">
-  <div class="section-head"><div class="eyebrow">Songs that feel like us</div><h2>Our soundtrack</h2><div class="ornament">— ✧ —</div></div>
-  <div class="paper music-box">
-    <p class="center" style="font-family:'IM Fell English',serif;font-style:italic">Add the songs that hold a little piece of your story.</p>
-    <label for="audioFiles"><strong>Choose your song files (MP3, M4A, etc.)</strong></label><br>
-    <input id="audioFiles" type="file" accept="audio/*" multiple>
-    <ul class="track-list" id="tracks"><li class="small">Your playlist will appear here after you add songs.</li></ul>
-    <audio id="player" controls style="width:100%"></audio>
-    <p class="small">Music note: choose audio files from your device. The songs play in this browser session and are not uploaded anywhere.</p>
-  </div>
-</section>
-</main>
-<footer>Made from a thousand little thoughts, <strong>with love</strong><br><span class="small">For Mowgli · A keepsake on the internet ♡</span></footer>
+<section class="section" id="welcome"><div class="section-head"><div class="eyebrow">A little note for you</div><h2>Hello, Donkey!</h2><div class="ornament">— ✧ —</div></div><article class="paper letter-text">
+<p>Hellooooo, Donkey! 🙈❤️</p>
+<p>I just wanted to tell you that I love you. But I wanted to do it a little differently, so I made this for you. And I reaaalllyyyy hope you like it!</p>
+<p>Now, this isn’t just a website. It’s for the days when we fight, when I refuse to back off, when I don’t apologise, or when I’ve done something way worse (which, knowing me, is possible 😭).</p>
+<p>It’s for whenever you’re angry with me, whenever you miss me, or whenever you just want me around but I’m not there.</p>
+<p>Think of this as a little piece of me that stays with you, even when I can’t be.</p>
+<p>Whenever you need me, whenever you miss me, just open meeeee!</p>
+<p>And one last thing…</p><p>I LOVEEEE YOUUUU, DONKEY! 🙈❤️</p>
+</article></section>
+<section class="section" id="letter"><div class="section-head"><div class="eyebrow">A note from my heart</div><h2>My dearest Mowgli</h2><div class="ornament">— ✧ —</div></div><article class="paper letter-text">
+<p>Babyyy I know I am wrong mne maf kardee plesssss babyyy Hu tne maybe Aatre nai Samjii saktii Pn Pachi samjiess I know k Tme gusse choo and to vandho nai pn don’t hurt yourself babyyy sorry Hu tmri jode nahi sorryyyy me Evu karyu sorryyy babyy I am really sorry ave tu gusso kries ne to Aakhi ghar sadgii jse because Tu already hot chuu ne ave avu kru chu babyy to Mru su tse do you want me hu badii jav Tara krodh thiiii !!!!!!!! Babyyy pelssssssssssssssss mani le ne mneee plessssss ne santii thi samjii ne hu samji jies plessss be with me don’t leave me babyyy pleassss babyyyy i love you so much Mara Mowgli you will always be my little boy and I love you Mara gandaaaa thank youuu Sant tva aju gusse to nahi ne ofc I cannot be wrong about youuuu baby i love youuu</p>
+<p>Awwwww mro Buddhuu Yaad kre che mnee heeeeee dobaaaa kemni Yaad Aie prince ne mriiiiii heeeeee Navrojjjj hoi che Aakho devasss to Biju karse bi suj nai baby babyyy mne bi Yaad ave che tmriiii Pn tmne aatliiiiii badhiii Yaad ave che babyyyyyyyyyyyyy heeeeeee awwwww babbyyy you r so cutee you are the best and no body could be better than youu and babyyyy I lovee you so much Mara pretty maraddddd I love you so muchhh Mara cutyyyyyy pie I love you so muchhh and you r the mostttttt handsome man to everrreer exist you definitely are damn hot  spicy but you are beautiful handsom kind cute ne tri Aakho Aie haiiiiiiiiii 🫠🫠🫠 no words Tara featuresss a baby you r the most gorgeous man to ever exist and you are indeed mr word !!!!! Worlds most handsom man I feel save only around you in you arms broad ass hel babyyyyyyyy thank youu for marking me the happiest woman ever alive n Jo Hu world hi hottest girl friend chu to Tara j lidhe because Tara vager to Hu girlfriend be nahi to hot to chhodi do butt I love youuuuuu and I miss youu🥹</p>
+</article></section>
+<section class="section" id="reasons"><div class="section-head"><div class="eyebrow">A hundred little things</div><h2>Reasons I Love You ❤️</h2><div class="ornament">— ✧ —</div></div><article class="paper letter-text"><p>Reasons I Love You ❤️</p><p>There is literally no response to love you because I love you is the only reason to love youuuuuuuuuu💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋 oi Evu nahi k Ksu Yaad aj na ayu Etle avu lakhyuuuu sachu mri feeling che a🥹</p></article></section>
+<section class="section" id="memories"><div class="section-head"><div class="eyebrow">Little moments, forever keepsakes</div><h2>Our memories</h2><div class="ornament">— ✧ —</div></div><div class="gallery">
+<div class="photo" style="--r:-2deg"><img src="assets/photo-1.jpg" alt="Add your first photo"><span>Our favourite little moment</span></div><div class="photo" style="--r:2deg"><img src="assets/photo-2.jpg" alt="Add your second photo"><span>A day I'll keep close</span></div><div class="photo" style="--r:-1deg"><img src="assets/photo-3.jpg" alt="Add your third photo"><span>Just us being us</span></div>
+</div><p class="memory-note">Your photo spaces are ready for your pictures.</p></section>
+<section class="section" id="secret"><div class="section-head"><div class="eyebrow">Only you can read this</div><h2>A little secret</h2><div class="ornament">— ✧ —</div></div><div class="paper secret"><p>There's a message folded away just for you.</p><button class="btn light" id="secretBtn" type="button" aria-expanded="false">Unfold my secret ♡</button><div class="secret-content" id="secretText">My type
+They ask what’s your type 
+And I replied 
+Some one who raises his voice and lifts his hand not to yell not to shout but to praise and sing out loud 
+Some one who proudly hold hand even in front of most high 
+Not just the one I am made for but the one whom I am made from and we be one till life</div></div></section>
+<section class="section"><div class="surprise"><div class="eyebrow" style="color:#d7b77d">A tiny surprise</div><h2>Just for you</h2><p>Because you deserve a surprise for no particular reason.</p><button class="btn" id="surpriseBtn" type="button" style="background:#f4e5c7;color:#5a1725">Open your surprise ✨</button><div class="surprise-message" id="surpriseText">You are my favourite plot twist. ♡</div></div></section>
+<section class="section" id="music"><div class="section-head"><div class="eyebrow">Songs that feel like us</div><h2>Our soundtrack</h2><div class="ornament">— ✧ —</div></div><div class="paper music-box"><p class="memory-note">Choose audio files from your device to play them here.</p><label for="audioFiles"><strong>Choose your song files</strong></label><br><input id="audioFiles" type="file" accept="audio/*" multiple><ul class="track-list" id="tracks"><li class="small">Your playlist will appear here after you add songs.</li></ul><audio id="player" controls style="width:100%"></audio></div></section>
+</main><footer>Made from a thousand little thoughts, <strong>with love</strong><br><span class="small">For Mowgli · A keepsake on the internet ♡</span></footer>
 <script>
-const envelope=document.getElementById('envelope');
-function openEnvelope(){envelope.classList.toggle('open');document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'start'});}
-envelope.addEventListener('click',openEnvelope);
-envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEnvelope();}});
-document.getElementById('secretBtn').addEventListener('click',()=>{document.getElementById('secretText').classList.toggle('show');});
-document.getElementById('surpriseBtn').addEventListener('click',()=>{document.getElementById('surpriseText').classList.toggle('show');});
-const fileInput=document.getElementById('audioFiles'), list=document.getElementById('tracks'), player=document.getElementById('player');
-let songs=[], currentUrls=[];
-fileInput.addEventListener('change',()=>{
-  currentUrls.forEach(URL.revokeObjectURL); currentUrls=[]; songs=Array.from(fileInput.files||[]).map(file=>({file,url:URL.createObjectURL(file)}));
-  list.innerHTML='';
-  if(!songs.length){list.innerHTML='<li class="small">Your playlist will appear here after you add songs.</li>';return;}
-  songs.forEach((song,i)=>{currentUrls.push(song.url);const li=document.createElement('li');const b=document.createElement('button');b.textContent='▶';b.setAttribute('aria-label','Play '+song.file.name);b.addEventListener('click',()=>{player.src=song.url;player.play();});const name=document.createElement('span');name.className='track-name';name.textContent=song.file.name.replace(/\.[^.]+$/,'');const num=document.createElement('span');num.className='small';num.textContent=String(i+1).padStart(2,'0');li.append(num,b,name);list.append(li);});
-  player.src=songs[0].url;
-});
+(function(){
+ const $=id=>document.getElementById(id);
+ function goTo(id){const el=$(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}
+ function openEnvelope(){ $('envelope').classList.add('open'); goTo('welcome'); }
+ $('envelope').addEventListener('click',openEnvelope);
+ $('openLetter').addEventListener('click',openEnvelope);
+ $('secretBtn').addEventListener('click',function(){const panel=$('secretText');const show=!panel.classList.contains('show');panel.classList.toggle('show',show);this.setAttribute('aria-expanded',String(show));this.textContent=show?'Fold my secret ♡':'Unfold my secret ♡';});
+ $('surpriseBtn').addEventListener('click',function(){const panel=$('surpriseText');const show=!panel.classList.contains('show');panel.classList.toggle('show',show);this.textContent=show?'Hide your surprise':'Open your surprise ✨';});
+ const input=$('audioFiles'),list=$('tracks'),player=$('player');let urls=[];
+ input.addEventListener('change',function(){urls.forEach(URL.revokeObjectURL);urls=[];list.replaceChildren();const files=Array.from(input.files||[]);if(!files.length){list.textContent='Your playlist will appear here after you add songs.';return;}files.forEach((file,i)=>{const url=URL.createObjectURL(file);urls.push(url);const li=document.createElement('li'),play=document.createElement('button'),name=document.createElement('span');play.type='button';play.textContent='▶';play.setAttribute('aria-label','Play '+file.name);play.addEventListener('click',()=>{player.src=url;player.play().catch(()=>{});});name.textContent=file.name.replace(/\.[^.]+$/,'');name.style.flex='1';li.append(play,name);list.append(li);if(i===0)player.src=url;});});
+})();
 </script>
-</body>
-</html>
+</body></html>
